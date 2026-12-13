@@ -1,0 +1,444 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "Day B - Lower body",
+  "description": "3-4 reps in reserve; never to failure. Rest 60-90 seconds. 50-60 min. Original prescription: Kettlebell goblet squat: 2-3 x 8-10; Kettlebell deadlift: 2-3 x 8-10; Split squat (support if needed): 2 x 6 per side; Hip bridge: 2 x 10-12; Dumbbell Romanian deadlift: 2 x 8-10; Bosu single-leg hold: 2 x 15-20 sec per side; Suitcase carry: 2 x 20 m per side; Bear crawl: 2 x 10 m",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "8",
+          "intervalUnitValue": "8",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_warmup",
+          "intervalDesc": "Warm up; finish manually"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Kettlebell goblet squat",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Kettlebell goblet squat: 8 reps. Plan: 2-3 x 8-10. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Kettlebell deadlift",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Kettlebell deadlift: 8 reps. Plan: 2-3 x 8-10. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Split squat (support if needed) - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Split squat (support if needed) - Left: 6 reps. Plan: 2 x 6 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Split squat (support if needed) - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Split squat (support if needed) - Right: 6 reps. Plan: 2 x 6 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Hip bridge",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Hip bridge: 10 reps. Plan: 2 x 10-12. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Dumbbell Romanian deadlift",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Dumbbell Romanian deadlift: 8 reps. Plan: 2 x 8-10. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bosu single-leg hold - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bosu single-leg hold - Left: 15 seconds. Plan: 2 x 15-20 sec per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bosu single-leg hold - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bosu single-leg hold - Right: 15 seconds. Plan: 2 x 15-20 sec per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Suitcase carry - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Suitcase carry - Left: 20 m; press Skip when completed. Plan: 2 x 20 m per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Suitcase carry - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Suitcase carry - Right: 20 m; press Skip when completed. Plan: 2 x 20 m per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bear crawl",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bear crawl: 10 m; press Skip when completed. Plan: 2 x 10 m. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "4",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_relax",
+          "intervalDesc": "Easy breathing and light stretching"
+        }
+      }
+    ],
+    "templateType": "0"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1797175869239,
+  "updatedAt": 1797175869239,
+  "status": "AVAILABLE",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练"
+}

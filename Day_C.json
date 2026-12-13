@@ -1,0 +1,386 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "Day C - Full body",
+  "description": "3-4 reps in reserve; never to failure. Rest 60-90 seconds. 50-60 min. Original prescription: Trap bar deadlift (light): 2-3 x 6-8; Push-ups (incline if needed): 2 x 6-8; Dumbbell bent-over row: 2 x 8-10; Step-ups (low box): 2 x 6 per side; Pallof press (banded): 2 x 8 per side; Farmer carry: 2 x 20 m; Sled push (light): 3 x 15 m",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "8",
+          "intervalUnitValue": "8",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_warmup",
+          "intervalDesc": "Warm up; finish manually"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Trap bar deadlift (light)",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Trap bar deadlift (light): 6 reps. Plan: 2-3 x 6-8. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Push-ups (incline if needed)",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Push-ups (incline if needed): 6 reps. Plan: 2 x 6-8. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Dumbbell bent-over row",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Dumbbell bent-over row: 8 reps. Plan: 2 x 8-10. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Step-ups (low box) - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Step-ups (low box) - Left: 6 reps. Plan: 2 x 6 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "6",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Step-ups (low box) - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Step-ups (low box) - Right: 6 reps. Plan: 2 x 6 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Pallof press (banded) - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Pallof press (banded) - Left: 8 reps. Plan: 2 x 8 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Pallof press (banded) - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Pallof press (banded) - Right: 8 reps. Plan: 2 x 8 per side. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Farmer carry",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Farmer carry: 20 m; press Skip when completed. Plan: 2 x 20 m. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Sled push (light)",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Sled push (light): 15 m; press Skip when completed. Plan: 3 x 15 m. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 90 seconds"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "4",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_relax",
+          "intervalDesc": "Easy breathing and light stretching"
+        }
+      }
+    ],
+    "templateType": "0"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1797175869240,
+  "updatedAt": 1797175869240,
+  "status": "AVAILABLE",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练"
+}

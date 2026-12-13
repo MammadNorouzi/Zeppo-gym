@@ -1,0 +1,563 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "Day B - Lower body - 3 sets",
+  "description": "3 sets per exercise; 8 reps (per side where applicable). Rest 60 seconds between sets and 120 seconds total between exercises. Timed holds and distance targets unchanged. Keep 3-4 reps in reserve for rep-based movements; never to failure. Cool down 5 minutes. Allow extra time for the increased volume.",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "8",
+          "intervalUnitValue": "8",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_warmup",
+          "intervalDesc": "Warm up; finish manually"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Kettlebell goblet squat",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Kettlebell goblet squat: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Kettlebell deadlift",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Kettlebell deadlift: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Split squat (support if needed) - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Split squat (support if needed) - Left: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Split squat (support if needed) - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Split squat (support if needed) - Right: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Hip bridge",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Hip bridge: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Dumbbell Romanian deadlift",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "intervalDesc": "Dumbbell Romanian deadlift: 8 reps. Keep 3-4 reps in reserve."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bosu single-leg hold - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bosu single-leg hold - Left: 15 seconds."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bosu single-leg hold - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bosu single-leg hold - Right: 15 seconds."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Suitcase carry - Left",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Suitcase carry - Left: 20 m; press Skip when completed."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Suitcase carry - Right",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Suitcase carry - Right: 20 m; press Skip when completed."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "2",
+          "intervalUnit": "1",
+          "intervalUnitValue": "60",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalDesc": "Extra 60 seconds before next exercise (120 seconds total including final set rest)"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "8",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "Bear crawl",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalDesc": "Bear crawl: 10 m; press Skip when completed."
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0",
+              "lengthUnit": 0,
+              "lengthUnitI18nKey": "gap_metric",
+              "actionName": "",
+              "selfWeightType": 0,
+              "mainPositions": [],
+              "subPositions": [],
+              "intervalDesc": "Rest 60 seconds after set"
+            }
+          }
+        ]
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "4",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0",
+          "lengthUnit": 0,
+          "lengthUnitI18nKey": "gap_metric",
+          "actionName": "",
+          "selfWeightType": 0,
+          "mainPositions": [],
+          "subPositions": [],
+          "intervalTypeI18nKey": "gapType_relax",
+          "intervalDesc": "Easy breathing and light stretching"
+        }
+      }
+    ],
+    "templateType": "0"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1797175869239,
+  "updatedAt": 1797175869239,
+  "status": "AVAILABLE",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练"
+}
